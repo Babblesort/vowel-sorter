@@ -1,5 +1,15 @@
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## About Vowel Sorter
+
+Vowel Sorter is an interactive React application that classifies characters as you type them. Each character is sorted into either a vowel list or a non-vowel list.
+
+### Vowel Classification
+
+This application treats the following characters as vowels: **a, e, i, o, u, and y** (both lowercase and uppercase).
+
+**Note on "y"**: The letter "y" is included as a vowel in this application. While "y" is sometimes considered a consonant and sometimes a vowel depending on context, this application consistently treats it as a vowel for classification purposes.
+
 ## Available Scripts
 
 In the project directory, you can run:
